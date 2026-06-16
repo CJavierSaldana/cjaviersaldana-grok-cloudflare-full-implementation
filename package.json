@@ -1,0 +1,18 @@
+{
+  "name": "cjaviersaldana-grok-cloudflare-full-implementation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787 --install-skills=false",
+    "dev:remote": "wrangler dev --remote --port 8787 --install-skills=false",
+    "deploy": "wrangler deploy",
+    "check": "wrangler deploy --dry-run",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "wrangler": "latest"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cjaviersaldana-grok-cloudflare-full-implementation",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-15",
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  },
+  "vars": {
+    "AI_GATEWAY_ID": "test",
+    "PUBLIC_BASE_URL": ""
+  },
+  "observability": {
+    "enabled": true
+  }
+}
